@@ -1,0 +1,30 @@
+# Runtime / generated directories
+cache/
+dist/
+installer_template/
+archive/
+_test_dist/
+
+# Large binaries & archives
+*.zip
+*.rar
+*.7z
+*.exe
+*.dll
+*.pima
+*.pimx
+*.sig
+*.part
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
